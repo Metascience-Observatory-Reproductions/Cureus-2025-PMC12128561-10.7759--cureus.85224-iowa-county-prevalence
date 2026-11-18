@@ -28,6 +28,8 @@ The Methods (Study design) call the work "a cross-sectional ecological study ana
 The eight columns are reproduced exactly, **792 of 792 cells**, by one program:
 
 ```python
+import numpy as np
+
 np.random.seed(0)
 diabetes       = np.random.uniform(6, 11, 99)      # draws   0-98
 hypertension   = np.random.uniform(28, 39, 99)     # draws  99-197
